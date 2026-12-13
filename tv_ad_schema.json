@@ -1,0 +1,47 @@
+{
+  "simulated": true,
+  "title": "Simulated TV Startup Advertisement Dataset",
+  "description": "Simulated dataset of 1,000 TV turn-on events (900 training rows and 100 locked test rows) created for a Stanford Probability for AI final project. Each tuple is [id, timeOfDayIndex, platformIndex, adPolicyIndex, countryIndex, channelIndex, adShown].",
+  "columns": [
+    "id",
+    "timeOfDayIndex",
+    "platformIndex",
+    "adPolicyIndex",
+    "countryIndex",
+    "channelIndex",
+    "adShown"
+  ],
+  "categories": {
+    "timeOfDay": [
+      "Morning (06:00-11:59)",
+      "Lunch (12:00-15:00)",
+      "Afternoon (15:01-17:59)",
+      "Dinner / Prime (18:00-22:00)",
+      "Late Night (22:01-05:59)"
+    ],
+    "platform": [
+      "Cable / Satellite",
+      "FAST / Ad-Supported Streaming",
+      "Smart TV Live IP",
+      "Public Broadcast / DTT"
+    ],
+    "adPolicy": [
+      "Standard Commercial Cap",
+      "Permissive (No Startup Cap)",
+      "Strict / Opt-In Required"
+    ],
+    "country": [
+      "Italy",
+      "United States",
+      "United Kingdom",
+      "Germany"
+    ],
+    "channel": [
+      "General Entertainment",
+      "Live Sports",
+      "24h News",
+      "Movies & Series",
+      "Public / Cultural"
+    ]
+  }
+}
